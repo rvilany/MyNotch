@@ -1,0 +1,36 @@
+MyNotch — License
+Copyright (c) 2026 rvilany. All Rights Reserved.
+
+This software ("MyNotch", the "App") is the property of its author. By
+downloading, installing, or using the App, you agree to the terms below.
+
+
+YOU MAY:
+  • Download, install, and use the App on your own Mac(s), for free, for
+    personal use.
+  • Share the OFFICIAL, UNMODIFIED download with others by linking them to
+    the official release page.
+
+
+YOU MAY NOT:
+  • Sell, rent, sublicense, or charge money for the App.
+  • Copy, re-upload, mirror, or redistribute the App as your own or from any
+    other location.
+  • Modify, adapt, translate, or create derivative works from the App.
+  • Reverse-engineer, decompile, or disassemble the App, or attempt to extract
+    its source code, except where this restriction is prohibited by law.
+  • Remove or alter any copyright, name, or notice in the App.
+  • Claim authorship of the App or pass it off as your own work.
+
+The source code is NOT licensed or provided. All rights to the source code are
+reserved by the author.
+
+
+NO WARRANTY:
+  The App is provided "AS IS", without warranty of any kind, express or
+  implied. The author is not liable for any damages arising from the use of
+  the App. You use it at your own risk.
+
+
+All rights not expressly granted above are reserved by the author.
+For permissions beyond this license, contact the author.
