@@ -6,6 +6,21 @@ inspired by the iPhone's Dynamic Island.
 
 > Made by **rvilany** ♥ · Version **1.0**
 
+<p align="center">
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/Download%20for%20macOS-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS"/></a>
+&nbsp;
+<a href="https://github.com/rvilany/MyNotch-Windows/releases/latest/download/MyNotch-Windows-Portable-x64.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-2a7bff?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"/></a>
+</p>
+
+---
+
+## 🆕 What's new
+- **MyNotch is now on Windows!** 🎉 A full Windows version with the same vibe —
+  now-playing music, hover-to-expand player, live lyrics, and calendar / battery /
+  recently-played widgets. On Windows laptops (no notch) you pick **Notch Island**
+  or **Dynamic Island** on first launch, switchable in Settings.
+  → **[Get MyNotch for Windows](https://github.com/rvilany/MyNotch-Windows)**
+
 ---
 
 ## ✨ What it does
